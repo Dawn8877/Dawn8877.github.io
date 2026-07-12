@@ -6,6 +6,7 @@ const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://dawn8877.github.io"),
   title: "Reese / Digital Lab",
   description: "Reese's personal digital lab for research, markets, AI, robotics, and agents.",
   icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
