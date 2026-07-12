@@ -54,6 +54,13 @@ export default function Home() {
         ))}
       </section>
 
+      <section className="research-preview" aria-label="Latest research">
+        <p className="overline">{t.researchPreviewMeta}</p>
+        <h2>{t.researchPreviewTitle}</h2>
+        <p>{t.researchPreviewText}</p>
+        <a className="button primary" href="/research/bond-trading/">{t.researchPreviewCta} <span>→</span></a>
+      </section>
+
       <section className="feature-grid">
         <article className="projects-panel" id="projects">
           <div className="panel-kicker">05 / OPEN SOURCE TRACE</div>
