@@ -1,14 +1,22 @@
 import Link from "next/link";
 import "./research.css";
 
-const questions = [
-  "不违约、持有到期时回报看似确定，为什么价格仍然变化？",
-  "市场利率上升时，为什么新发固定利率债的票息更高？",
-  "全价、净价、应计利息如何避免把时间流逝误读成交易收益？",
-  "质押式回购为何能放大收益，也会放大什么风险？",
-  "久期为什么同时是平均回本时间与利率敏感度？",
+const days = [
+  { day: "DAY 01", title: "债券常识", items: ["债权 vs 股权", "利率债 / 信用债 / 可转债", "票息 / 资本利得 / 杠杆收益"] },
+  { day: "DAY 02", title: "价格、利息与收益率", items: ["全价 = 净价 + 应计利息", "应计利息：面值 × 票面利率 × 计息天数 / 365", "到期收益率 YTM：现金流贴现率"] },
+  { day: "DAY 03", title: "直接买债与买债基", items: ["银行间 / 交易所 / 柜台市场", "个人投资者的门槛与交易约束", "债基：组合分散、专业管理、流动性"] },
+  { day: "DAY 04", title: "纯债基金家族", items: ["纯债：不投股票与新股申购", "中长期纯债 vs 短久期纯债", "短融 / 超短融 / 一年以内债券"] },
+  { day: "DAY 05", title: "久期与杠杆", items: ["久期：现金流加权平均时间", "久期越长，利率敏感度越高", "质押式回购 / 融资成本 / 息差", "骑乘策略与滚动回购"] },
+  { day: "DAY 06", title: "债券风险", items: ["利率风险", "信用风险", "流动性风险", "回购融资与资金链风险"] },
+  { day: "DAY 07", title: "利率债：基本面", items: ["国债收益率曲线", "水平、斜率、期限利差", "GDP / CPI / 经济增长与通胀预期"] },
+  { day: "DAY 08", title: "利率债：政策面", items: ["货币政策", "财政政策", "M2 / GDP / CPI", "政策 → 资金面 → 利率"] },
+  { day: "DAY 09", title: "利率债：资金面", items: ["回购利率与资金松紧", "银行间资金利率", "流动性投放与资金季节性", "资金面 → 债券收益率"] },
+  { day: "DAY 10", title: "信用债：宏观与行业", items: ["信用分析四只脚", "宏观 / 行业 / 发行人 / 流动性", "行业景气、政策环境、信用利差"] },
+  { day: "DAY 11", title: "信用债：发行人", items: ["现金流与偿债来源", "盈利、负债、偿债能力", "城投债 vs 产业债", "城投：发行人 + 地方政府资质"] },
+  { day: "DAY 12", title: "信用利差", items: ["利差 = 风险补偿", "城投：区域分化", "产业：行业分化", "信用风险变化 → 利差变化"] },
+  { day: "DAY 13", title: "数据与信息源", items: ["国债收益率与收益率曲线", "基本面 / 政策面 / 资金面数据", "发行人信用资料与债券指数", "机构研究：观点与证据分开"] },
 ];
 
 export default function BondTradingResearch() {
-  return <main className="research-page"><Link href="/" className="research-back">← Reese / Research</Link><p className="research-kicker">READING WORKBOOK · FIXED INCOME · JUL 2026</p><h1>从“固定回报”到<br />“可交易风险”</h1><p className="research-lead">《30天成为债券研究员》与个人 Gemini 学习对话的第一篇阅读工作簿。目标不是记术语，而是建立一条能继续推演的定价逻辑。</p><section className="research-section"><p className="research-label">QUESTION PATH</p><ol>{questions.map((question, index) => <li key={question}><span>0{index + 1}</span>{question}</li>)}</ol></section><section className="research-section"><p className="research-label">WORKING MODEL</p><div className="model-grid"><article><h2>价格与收益率</h2><p>固定现金流的现值取决于市场要求的收益率。要求收益率上升，价格下降；反之亦然。</p></article><article><h2>净价与全价</h2><p>全价 = 净价 + 应计利息。看行情以净价、收益率为主；交收支付的是全价。</p></article><article><h2>回购与杠杆</h2><p>收益率高于融资成本时可放大息差；资金利率、券价与融资可得性会同时决定风险。</p></article><article><h2>久期与凸性</h2><p>久期越长，利率敏感度越高。久期是近似的一阶工具，真实曲线还要看凸性。</p></article></div></section><section className="research-section caution"><p className="research-label">KEEP OPEN</p><h2>三条不能跳过的校验</h2><ul><li>课程里的市场规则与产品案例有历史时间点，需要用当前资料复核。</li><li>“收益率变动 × 久期”只适用于小幅变动的近似，不能替代完整定价。</li><li>短久期降低利率风险，不等于消除信用风险和流动性风险。</li></ul></section><section className="research-section"><p className="research-label">NEXT EXERCISES</p><ol className="exercise-list"><li>手算一笔 41 天计息的应计利息、净价与全价。</li><li>画出一只债券的价格—到期收益率曲线。</li><li>拆解一份债券基金季报：券种、杠杆、现金与久期线索。</li></ol></section><footer className="research-footer">Source: private reading materials and personal learning dialogue. This page is educational research, not investment advice.</footer></main>;
+  return <main className="research-page"><Link href="/" className="research-back">← Reese / Research</Link><p className="research-kicker">READING INDEX · FIXED INCOME · DAY 01–13</p><h1>债券研究员<br />知识索引</h1><p className="research-lead">《30天成为债券研究员》Day 1–13 · 只保留复习触发词。</p><section className="research-section"><p className="research-label">MEMORY MAP</p><div className="day-grid">{days.map((entry) => <article key={entry.day} className="day-card"><p>{entry.day}</p><h2>{entry.title}</h2><ul>{entry.items.map((item) => <li key={item}>{item}</li>)}</ul></article>)}</div></section><section className="research-section"><p className="research-label">REVIEW ORDER</p><div className="review-tags"><span>债券是什么</span><span>怎么定价</span><span>怎么买与怎么配</span><span>利率债三面</span><span>信用债四脚</span><span>去哪找数据</span></div></section><footer className="research-footer">Source: private reading materials and personal learning dialogue. Educational research only, not investment advice.</footer></main>;
 }
