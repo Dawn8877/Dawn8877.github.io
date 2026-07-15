@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { labContent, type Language } from "../lib/lab-content";
 
-const anchors = ["#now", "#research", "#market", "#build", "#projects", "#brief"];
+const anchors = ["#now", "#research", "/market-notes", "#build", "#projects", "#brief"];
 
 export default function Home() {
   const [language, setLanguage] = useState<Language>("zh");
@@ -49,7 +49,7 @@ export default function Home() {
             <p className="card-cn">{section.cn}</p>
             <p className="description">{section.description}</p>
             <ul>{section.items.map((item) => <li key={item}>{item}</li>)}</ul>
-            <a href={section.id === "market" ? "#market-notes" : "#top"} className="card-arrow" aria-label={`Explore ${section.title}`}>→</a>
+            <a href={section.id === "market" ? "/market-notes" : "#top"} className="card-arrow" aria-label={`Explore ${section.title}`}>→</a>
           </article>
         ))}
       </section>
@@ -57,7 +57,7 @@ export default function Home() {
       <section className="market-notes" id="market-notes" aria-label="Market Notes review questions and trading discipline">
         <div className="market-notes-head"><p className="overline">MARKET NOTES / REVIEW LOOP</p><h2>{t.marketNoteTitle}</h2><p>{t.marketNoteIntro}</p></div>
         <div className="market-question-grid">{t.marketQuestions.map((note) => <article key={note.label}><span>{note.label}</span><h3>{note.title}</h3><p>{note.text}</p></article>)}</div>
-        <div className="discipline"><div><p className="overline">REPEATABLE RULES</p><h3>{t.marketRulesTitle}</h3></div><ol>{t.marketRules.map((rule) => <li key={rule}>{rule}</li>)}</ol></div>
+        <div className="discipline"><div><p className="overline">REPEATABLE RULES</p><h3>{t.marketRulesTitle}</h3><a className="text-link" href="/market-notes">打开完整复盘 <span>→</span></a></div><ol>{t.marketRules.map((rule) => <li key={rule}>{rule}</li>)}</ol></div>
       </section>
 
       <section className="research-preview" aria-label="Latest research">
