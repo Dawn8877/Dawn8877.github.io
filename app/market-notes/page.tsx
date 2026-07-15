@@ -36,6 +36,16 @@ export default function MarketNotesPage() {
               <span>REVIEW</span>
             </div>
             <h2>{review.title}</h2>
+            <div className="review-dialogue">
+              <div>
+                <span>原始提问</span>
+                <p>{review.prompt}</p>
+              </div>
+              <div>
+                <span>回答摘要</span>
+                <p>{review.answer}</p>
+              </div>
+            </div>
             <p className="review-summary">{review.summary}</p>
             <div className="review-columns">
               <div>
