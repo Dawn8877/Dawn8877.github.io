@@ -36,7 +36,7 @@ export default function Home() {
     </div></section>
 
     <div className="section-stack">
-      <section className="lab-section reveal spotlight-card" id="research"><div className="section-number">01 / RESEARCH</div><div className="section-content"><h2>把问题留在桌面上。</h2><p>论文、阅读笔记、模型实验，以及还没有答案的长期问题。</p></div><a className="section-link" href="/research/bond-trading/">打开研究索引 <span>↗</span></a></section>
+      <section className="lab-section reveal spotlight-card" id="research"><div className="section-number">01 / RESEARCH</div><div className="section-content"><h2>把问题留在桌面上。</h2><p>论文、阅读笔记、模型实验，以及还没有答案的长期问题。</p></div><div className="section-links"><a className="section-link" href="/research/bond-trading/">债券研究索引 <span>↗</span></a><a className="section-link" href="/research/options-strategy/">期权交易节目记录 <span>↗</span></a></div></section>
       <section className="lab-section reveal spotlight-card" id="market"><div className="section-number">02 / MARKET NOTES</div><div className="section-content"><h2>观察变化，记录判断。</h2><p>围绕 AI infra、机器人、半导体、中国资产、港股与美股的主题追踪和交易复盘。</p></div><a className="section-link" href="/market-notes">打开完整复盘 <span>↗</span></a></section>
       <section className="lab-section reveal spotlight-card" id="build"><div className="section-number">03 / BUILD LOG</div><div className="section-content"><h2>让想法变成可运行的东西。</h2><p>记录用 agent 做过什么、踩过什么坑，以及下一次如何做得更好。</p></div></section>
       <section className="lab-section reveal spotlight-card" id="projects"><div className="section-number">04 / GITHUB PROJECTS</div><div className="section-content"><h2>代码是思考留下的痕迹。</h2><p>自动或半自动聚合 GitHub 项目，用更友好的方式解释每个项目解决了什么问题。</p></div><a className="section-link" href="https://github.com/Dawn8877" target="_blank" rel="noreferrer">GitHub <span>↗</span></a></section>
